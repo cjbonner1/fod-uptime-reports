@@ -20,7 +20,7 @@ light_fill = PatternFill("solid", fgColor="D6E4F0")
 green_font = Font(name=FN, size=11, bold=True, color="006100")
 
 # ============================================================
-# 2026 DATA (UPDATED: includes full Jan-Oct 2026; Nov 2026 partial through 2026-11-16)
+# 2026 DATA (UPDATED: includes full Jan-Nov 2026; Dec 2026 stub)
 # ============================================================
 raw_2026 = [
     # Nov 2026 (COMPLETE) -- all GMT (Nov-Mar, no BST conversion needed)
