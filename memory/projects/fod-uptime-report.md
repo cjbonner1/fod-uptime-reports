@@ -5,7 +5,7 @@
 **Build Script:** build_update_feb.py (Python/openpyxl, generates entire workbook from scratch)
 **Owner:** Chance Bonner (cbonner@opentext.com)
 **Created:** February 19, 2026
-**Last Updated:** November 2, 2026 (Oct 2026 finalized; Nov 2026 stub added)
+**Last Updated:** December 2, 2026 (Nov 2026 finalized; Dec 2026 stub added)
 
 ## What It Is
 Monthly uptime report for Fortify on Demand (FoD). Tracks outages and maintenance and calculates uptime percentage. Delivered as an Excel workbook. The report states measured availability only and does not assert a service level target.
@@ -54,10 +54,11 @@ Monthly uptime report for Fortify on Demand (FoD). Tracks outages and maintenanc
 | Aug 2026 | 1 | 105 | 99.7648% |
 | Sep 2026 | 2 | 8 | 99.9815% |
 | Oct 2026 | 0 | 0 | 100.0000% |
-| Nov 2026 (in progress) | 0 | 0 | n/a (in progress) |
-| **YTD (Jan-Oct)** | **33** | **256** | **99.9415%** |
+| Nov 2026 | 2 | 63 | 99.8542% |
+| Dec 2026 (in progress) | 0 | 0 | n/a (in progress) |
+| **YTD (Jan-Nov)** | **35** | **319** | **99.9337%** |
 
-Scope note: from Aug 2026 these figures cover core services only. Oct had 0 core outages; all events were Maintenance or Service Degradation. Sep's 2 incidents: APAC Portal Sep 14 (4 min) and AMS Portal Sep 7 (4 min). Aug incident was FedRAMP Portal and API outage on Aug 29 (105 min). Jan through Jul are unchanged from the versions previously issued and still include all services.
+Scope note: from Aug 2026 these figures cover core services only. Nov incidents: EMEA Portal/API Nov 9 (62 min), FedRAMP Portal Nov 16 (1 min). EU maintenance Nov 20-23 and EMEA/AMS service degradation Nov 17-18 tracked but excluded. Extensive Vulncat outages Nov 20-26 tracked on Regional Breakout, excluded from official figure. Oct had 0 core outages; Sep's 2 incidents: APAC Portal Sep 14 (4 min) and AMS Portal Sep 7 (4 min). Aug incident was FedRAMP Portal and API outage Aug 29 (105 min). Jan through Jul unchanged from versions previously issued.
 
 ## Uptime Formula
 - Monthly: 1 - (Outage Minutes / Total Minutes in Month)
