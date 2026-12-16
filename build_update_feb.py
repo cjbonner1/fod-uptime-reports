@@ -20,9 +20,142 @@ light_fill = PatternFill("solid", fgColor="D6E4F0")
 green_font = Font(name=FN, size=11, bold=True, color="006100")
 
 # ============================================================
-# 2026 DATA (UPDATED: includes full Jan-Nov 2026; Dec 2026 stub)
+# 2026 DATA (UPDATED: includes full Jan-Nov 2026; Dec 2026 partial through Dec 16)
 # ============================================================
 raw_2026 = [
+    # Dec 2026 (partial through Dec 16, 2026) -- all GMT (Dec = winter, no BST conversion)
+    ("2026-12-16 10:54","2026-12-16 10:56","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-15 17:49","2026-12-15 17:50","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-15 17:40","2026-12-15 17:41","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-15 17:35","2026-12-15 17:36","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-15 17:22","2026-12-15 17:24","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-15 17:05","2026-12-15 17:07","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-15 16:45","2026-12-15 16:48","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-15 16:36","2026-12-15 16:38","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-15 16:28","2026-12-15 16:30","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 20:38","2026-12-14 20:39","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 20:34","2026-12-14 20:36","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 20:29","2026-12-14 20:31","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 20:25","2026-12-14 20:26","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 20:00","2026-12-14 20:01","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 19:57","2026-12-14 19:59","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 19:53","2026-12-14 19:54","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 19:30","2026-12-14 19:33","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 19:27","2026-12-14 19:28","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 19:13","2026-12-14 19:25","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 19:08","2026-12-14 19:11","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 18:59","2026-12-14 19:03","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 18:50","2026-12-14 18:51","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 18:41","2026-12-14 18:44","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 18:25","2026-12-14 18:27","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 18:23","2026-12-14 18:24","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 18:19","2026-12-14 18:21","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 17:50","2026-12-14 17:53","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-14 14:22","2026-12-14 15:10","Outage","Fortify on Demand Tenant Portal - AMS"),
+    ("2026-12-14 14:22","2026-12-14 15:10","Outage","Fortify on Demand API - AMS"),
+    ("2026-12-13 20:10","2026-12-13 20:11","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 19:27","2026-12-13 19:35","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 18:46","2026-12-13 18:52","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 18:29","2026-12-13 18:34","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 18:22","2026-12-13 18:25","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 18:20","2026-12-13 18:21","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 18:12","2026-12-13 18:14","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 18:07","2026-12-13 18:08","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 17:45","2026-12-13 18:04","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 17:36","2026-12-13 17:41","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 17:31","2026-12-13 17:35","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-13 16:53","2026-12-13 16:54","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 07:27","2026-12-12 07:31","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 07:25","2026-12-12 07:26","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 07:20","2026-12-12 07:21","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 07:07","2026-12-12 07:19","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 07:00","2026-12-12 07:06","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 06:48","2026-12-12 06:52","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 06:44","2026-12-12 06:46","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 06:39","2026-12-12 06:41","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 06:35","2026-12-12 06:37","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-12 06:23","2026-12-12 06:25","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 11:06","2026-12-11 11:08","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:59","2026-12-11 11:00","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:57","2026-12-11 10:58","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:50","2026-12-11 10:51","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:45","2026-12-11 10:48","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:43","2026-12-11 10:44","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:39","2026-12-11 10:40","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:29","2026-12-11 10:30","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:23","2026-12-11 10:24","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:20","2026-12-11 10:21","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:07","2026-12-11 10:18","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 10:03","2026-12-11 10:05","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 09:58","2026-12-11 09:59","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 09:48","2026-12-11 09:51","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 09:13","2026-12-11 09:14","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 09:07","2026-12-11 09:09","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 05:48","2026-12-11 06:57","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 05:35","2026-12-11 05:44","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 05:32","2026-12-11 05:33","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 05:29","2026-12-11 05:30","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-11 05:25","2026-12-11 05:27","Outage","Fortify on Demand Tenant Portal - FedRAMP"),
+    ("2026-12-11 02:43","2026-12-11 02:44","Outage","Fortify on Demand Tenant Portal - FedRAMP"),
+    ("2026-12-10 22:25","2026-12-10 22:26","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 16:40","2026-12-10 16:41","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 16:37","2026-12-10 16:38","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 16:32","2026-12-10 16:35","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 16:23","2026-12-10 16:24","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 16:19","2026-12-10 16:20","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 16:15","2026-12-10 16:17","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 16:06","2026-12-10 16:07","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 15:53","2026-12-10 15:54","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 15:44","2026-12-10 15:45","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 15:34","2026-12-10 15:35","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 14:20","2026-12-10 16:55","Service Degradation","Fortify on Demand Tenant Portal - EMEA"),
+    ("2026-12-10 14:20","2026-12-10 16:55","Service Degradation","Fortify on Demand API - EMEA"),
+    ("2026-12-10 13:33","2026-12-10 13:34","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-10 11:35","2026-12-10 11:37","Outage","Fortify on Demand Tenant Portal - FedRAMP"),
+    ("2026-12-10 11:30","2026-12-10 11:33","Outage","Fortify on Demand API - FedRAMP"),
+    ("2026-12-10 11:29","2026-12-10 11:32","Outage","Fortify on Demand Tenant Portal - FedRAMP"),
+    ("2026-12-10 11:28","2026-12-10 11:29","Outage","Fortify on Demand API - FedRAMP"),
+    ("2026-12-09 00:18","2026-12-09 01:39","Maintenance","Fortify on Demand Tenant Portal - FedRAMP"),
+    ("2026-12-09 00:18","2026-12-09 01:39","Maintenance","Fortify on Demand API - FedRAMP"),
+    ("2026-12-07 14:02","2026-12-07 14:03","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 13:51","2026-12-07 13:52","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 13:33","2026-12-07 13:46","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 13:31","2026-12-07 13:32","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 11:47","2026-12-07 13:29","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 11:40","2026-12-07 11:46","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 11:35","2026-12-07 11:39","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 11:21","2026-12-07 11:26","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 11:06","2026-12-07 11:17","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 10:48","2026-12-07 11:05","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 10:40","2026-12-07 10:46","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 10:38","2026-12-07 10:39","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 10:35","2026-12-07 10:36","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 10:28","2026-12-07 10:29","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 10:13","2026-12-07 10:15","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 10:06","2026-12-07 10:12","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 10:02","2026-12-07 10:03","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 09:23","2026-12-07 09:57","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 09:21","2026-12-07 09:22","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 09:14","2026-12-07 09:15","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 09:10","2026-12-07 09:11","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 09:07","2026-12-07 09:08","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 09:03","2026-12-07 09:05","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 08:51","2026-12-07 08:55","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-07 08:45","2026-12-07 08:47","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-04 09:41","2026-12-04 09:48","Outage","Fortify on Demand API - AMS"),
+    ("2026-12-04 06:26","2026-12-04 06:31","Outage","Fortify on Demand Tenant Portal - AMS"),
+    ("2026-12-03 04:06","2026-12-03 09:47","Maintenance","Fortify on Demand Tenant Portal - AMS"),
+    ("2026-12-03 04:06","2026-12-03 09:47","Maintenance","Fortify on Demand API - AMS"),
+    ("2026-12-03 01:16","2026-12-03 04:07","Maintenance","Fortify on Demand Tenant Portal - EMEA"),
+    ("2026-12-03 01:16","2026-12-03 04:07","Maintenance","Fortify on Demand API - EMEA"),
+    ("2026-12-03 01:16","2026-12-03 04:07","Maintenance","Fortify on Demand Tenant Portal - EU"),
+    ("2026-12-03 01:16","2026-12-03 04:07","Maintenance","Fortify on Demand API - EU"),
+    ("2026-12-02 18:07","2026-12-02 21:07","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-02 16:07","2026-12-02 16:08","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-01 23:06","2026-12-01 23:08","Outage","Fortify on Demand - Vulncat"),
+    ("2026-12-01 15:59","2026-12-01 16:58","Outage","Fortify on Demand Tenant Portal - EMEA"),
+    ("2026-12-01 15:59","2026-12-01 16:58","Outage","Fortify on Demand API - EMEA"),
+    ("2026-12-01 15:37","2026-12-01 15:58","Outage","Fortify on Demand Tenant Portal - EMEA"),
     # Nov 2026 (COMPLETE) -- all GMT (Nov-Mar, no BST conversion needed)
     ("2026-11-29 07:09","2026-11-29 07:10","Outage","Fortify on Demand - Vulncat"),
     ("2026-11-28 23:32","2026-11-28 23:36","Outage","Fortify on Demand - Vulncat"),
@@ -881,7 +1014,7 @@ ws.cell(row=row, column=1, value=f"YTD Outage Time: {ytd_outage_min:.0f} minutes
 ws.cell(row=row, column=7, value=f"4. YTD uptime of {ytd_uptime*100:.4f}% (Jan-Nov). November added 63 outage minutes, lowering the YTD figure slightly. August core downtime was driven by the Aug 29 FedRAMP Portal and API outage (105 min). Months before August 2026 are unchanged from versions previously issued.").font = body_font
 row += 1
 ws.cell(row=row, column=1, value=f"YTD Uptime: {ytd_uptime*100:.4f}% (completed months only)").font = body_font
-ws.cell(row=row, column=7, value="5. Nov 2026 closed with 2 core outages: EMEA Portal and API Nov 9 (62 min) and FedRAMP Portal Nov 16 (1 min). EU maintenance Nov 20-23 and EMEA/AMS service degradation Nov 17-18 tracked but not counted. Oct 2026 had 0 core outages (100.0000%). Dec 2026 in progress.").font = body_font
+ws.cell(row=row, column=7, value="5. Nov 2026 closed with 2 core outages: EMEA Portal and API Nov 9 (62 min) and FedRAMP Portal Nov 16 (1 min). EU maintenance Nov 20-23 and EMEA/AMS service degradation Nov 17-18 tracked but not counted. Oct 2026 had 0 core outages (100.0000%). Dec 2026 partial through Dec 16: core outages to date include EMEA Portal/API Dec 1, AMS Portal/API Dec 4 and Dec 14, and FedRAMP Portal/API Dec 10-11. EMEA service degradation Dec 10 tracked but not counted.").font = body_font
 row += 2
 
 # Monthly Summary Table
@@ -2171,7 +2304,7 @@ ws_dec.column_dimensions['E'].width = 18
 r = 1
 ws_dec.cell(row=r, column=1, value="December 2026 - Monthly Detail (In Progress)").font = title_font
 r += 2
-ws_dec.cell(row=r, column=1, value="Month in progress. Will be finalized after December 31, 2026.").font = note_font
+ws_dec.cell(row=r, column=1, value="Partial data through December 16, 2026. Will be finalized after December 31, 2026.").font = note_font
 r += 2
 
 dec_min = 44640
@@ -2265,7 +2398,7 @@ r = write_note(r, "ABOUT THIS FILE", True)
 r = write_note(r, "This workbook is the 2026 Fortify on Demand uptime report. It is structured for monthly updates and yearly rollup.")
 r = write_note(r, "It was first created in February 2026 using data scraped from https://status.fortify.com/history.")
 r = write_note(r, "A prior report covering September 2024 - September 2025 was produced separately. This file starts fresh at 2026 to avoid overlap.")
-r = write_note(r, "Last updated: December 2, 2026 (Nov 2026 finalized; 2 core outages, 63 min, 99.8542%; extensive Vulncat outages Nov 20-26 tracked; Dec 2026 stub added).")
+r = write_note(r, "Last updated: December 16, 2026 (Dec 2026 mid-month snapshot; partial through Dec 16; 124 events scraped from status.fortify.com).")
 r += 1
 
 r = write_note(r, "DATA SOURCE", True)
@@ -2404,7 +2537,7 @@ r += 1
 
 r = write_note(r, "CONTACT / HISTORY", True)
 r = write_note(r, "First created: February 19, 2026")
-r = write_note(r, "Last updated: December 2, 2026")
+r = write_note(r, "Last updated: December 16, 2026")
 r = write_note(r, "Created by: Chance Bonner (cbonner@opentext.com)")
 r = write_note(r, "Source reference: Previous 2025 report was a separate deliverable; this file does not overlap with it.")
 r = write_note(r, "Automation potential: The monthly update process follows a repeatable pattern and could be scripted.")
